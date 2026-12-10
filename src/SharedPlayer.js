@@ -8,8 +8,9 @@ export default function SharedPlayer({ url, style = {}, ...props }) {
         width: "100%",
         maxWidth: "1440px",
         textAlign: "left",
-        marginTop: 0, // Remove top margin
-        marginBottom: 0, // Remove bottom margin
+        aspectRatio: "426 / 240",
+        marginTop: "10px",
+        marginBottom: 0,
         padding: 0,
         ...style
       }}
@@ -18,8 +19,8 @@ export default function SharedPlayer({ url, style = {}, ...props }) {
         url={url}
         controls={true}
         width="100%"
-        height="32vw"
-        style={{ margin: 0, padding: 0 }} // Remove player margin/padding
+        height="100%"
+        style={{ margin: 0, padding: 0 }}
         {...props}
       />
     </div>

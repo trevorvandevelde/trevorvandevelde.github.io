@@ -9,7 +9,9 @@ export const commandCreator = (parsedStructure, history, searchQuery = "") => {
       const hashtags = Array.isArray(entry.hashtags) ? entry.hashtags : [];
       const hashtagStrings = hashtags.map(h => "#" + h.replace(/\s+/g, ""));
       const yearStr = entry.year ? String(entry.year) : "";
-      const searchTerms = [key, ...hashtags, ...hashtagStrings, yearStr].join(" ");
+      const searchTermsRaw = [key, ...hashtags, ...hashtagStrings, yearStr].join(" ");
+      const searchTermsHyphen = searchTermsRaw.replace(/\s+/g, "-");
+      const searchTerms = `${searchTermsRaw} ${searchTermsHyphen}`;
       projectCommands.push({
         name: key,
         path: entry.path,
@@ -68,10 +70,10 @@ export const commandCreator = (parsedStructure, history, searchQuery = "") => {
     // Weighted shuffle: recent projects have higher chance to stay near top
     for (let i = 0; i < projectCommands.length - 1; i++) {
       // Weight: more recent = less likely to move far
-      const weight = Math.max(1, 2 - i); // tweak 5 for bias strength
+      const weight = Math.max(1, 5 - i); // tweak 5 for bias strength
       const j = i + Math.floor(Math.random() * weight);
       if (j < projectCommands.length) {
-        [projectCommands[i], projectCommands[j]] = [projectCommands[j], projectCommands[i]];
+        //[projectCommands[i], projectCommands[j]] = [projectCommands[j], projectCommands[i]];
       }
     }
     return [...nonProjectCommands, ...projectCommands];

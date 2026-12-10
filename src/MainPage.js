@@ -9,6 +9,7 @@ import "react-command-palette/dist/themes/chrome.css";
 import content from "./content";
 import { commandCreator } from "./commandUtils";
 import { getCommandsSource } from "./commandUtils";
+import "./css/page-layout.css";
 
 import {
   getLeftColStyle,
@@ -17,6 +18,7 @@ import {
   lastUpdatedStyle,
   SharedCommandPalette,
   SharedHeader,
+  SharedContact,
   normalizePath
 } from "./sharedLayout";
 
@@ -64,32 +66,24 @@ export default class MainPage extends React.Component {
     return (
       <div>
         <Container fluid>
-           <Row style={{
-          paddingLeft: isMobile ? "0" : "100px",
-          paddingRight: isMobile ? "0" : "100px"
-        }}>
+           <Row className={`page-row${isMobile ? " page-row-mobile" : ""}`}>
             {/* Left Column */}
-             <Col style={leftColStyle}>
-                <div style={commandPaletteStyle}>
+             <Col className="page-navigation" style={leftColStyle}>
+                <div className="page-command-palette" style={commandPaletteStyle}>
                 <SharedHeader />
-                <SharedCommandPalette commands={filteredCommands} isMobile={isMobile} />
+                <SharedCommandPalette commands={filteredCommands} isMobile={isMobile} width={isMobile ? "100%" : undefined} />
+                <SharedContact />
                 </div>
             </Col>
 
             {/* Right Column */}
-            <Col style={{
-            marginTop: "40px",
-            marginLeft: isMobile ? "0" : "100px",
-            backgroundColor: "#FFFFFF",
-            width: isMobile ? "100vw" : undefined,
-            minWidth: isMobile ? "100vw" : undefined
-          }}>
+            <Col className="page-content" style={{ backgroundColor: "#FFFFFF" }}>
               <b>
                 <Link to={prev}>&lt;&lt; {prev}</Link>
               </b>
               <h2 style={{ marginTop: "38px" }}>{title}</h2>
               <div style={{ marginTop: "20px" }}>
-                {body}
+                {prev === "/projects" ? <div className="project-detail">{body}</div> : body}
                 <br />
                 <p style={lastUpdatedStyle}>Last updated: {lastUpdated}</p>
                 <br />

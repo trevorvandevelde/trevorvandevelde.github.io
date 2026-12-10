@@ -1,0 +1,95 @@
+.page-row {
+  padding: 0 100px;
+}
+
+.page-content {
+  min-width: 0;
+  margin: 40px 0 40px 100px;
+}
+
+.project-gallery {
+  max-width: 800px;
+}
+
+.project-gallery-link {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: inherit;
+}
+
+.home-row a,
+.home-row .chrome-suggestion,
+.home-row .chrome-suggestion > b {
+  color: #007bff;
+}
+
+.project-gallery-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-gallery-title {
+  overflow-wrap: anywhere;
+}
+
+.project-detail {
+  width: 100%;
+  max-width: 800px;
+}
+
+.project-detail > p,
+.project-detail > :not(.project-detail) > p {
+  margin-bottom: 8px;
+}
+
+.superlubricity > p {
+  margin-bottom: 0;
+}
+
+.page-row-mobile {
+  padding: 0;
+}
+
+.page-row-mobile .page-navigation {
+  flex-basis: 100%;
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+.page-row-mobile .page-command-palette {
+  position: relative !important;
+  top: 0 !important;
+  width: 100% !important;
+}
+
+.page-row-mobile .page-content {
+  flex-basis: 100%;
+  margin: 40px 0;
+}
+
+@media (max-width: 900px) {
+  .page-row {
+    padding: 0;
+  }
+
+  .page-navigation {
+    flex-basis: 100%;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .page-command-palette {
+    position: relative !important;
+    top: 0 !important;
+    width: 100% !important;
+  }
+
+  .page-content {
+    flex-basis: 100%;
+    margin: 40px 0;
+  }
+}

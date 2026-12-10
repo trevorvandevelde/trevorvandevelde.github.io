@@ -32,7 +32,7 @@ export const getCommandPaletteStyle = (isMobile) => ({
   justifyContent: "center",
   position: isMobile ? "relative" : "fixed",
   top: isMobile ? "0" : "30%",
-  width: isMobile ? "100vw" : "50%",
+  width: isMobile ? "100%" : "50%",
   transform: "translate(-0%, -0px)",
   marginLeft: isMobile ? "0" : "0",
   overflow: "hidden"
@@ -56,31 +56,33 @@ export const lastUpdatedStyle = {
 
 export const normalizePath = path => path.split(/[?#]/)[0].replace(/\/+$/, "");
 
-export function SharedCommandPalette({ commands, isMobile }) {
+export function SharedCommandPalette({ commands, isMobile, width }) {
+  
   return (
 
     <CommandPalette
       commands={commands}
       display="inline"
+      open={isMobile ? true : false}
       hotKeys="command+p"
       renderCommand={cmd => <div>{cmd.path}</div>}
       closeOnSelect={false}
       theme={chrome}
       placeholder="u can type things to search"
-      autofocus
+      showSearch={true}
       maxDisplayed={8}
       options={{
         key: "name",
         keys: ["name", "searchTerms", "year"],
         threshold: -Infinity,
-        limit: 5,
+        limit: 8,
         allowTypo: true,
         scoreFn: null
       }}
-      style={{ width: isMobile ? "100vh" : "50vh", 
-        fontSize: isMobile ? 16 : undefined
+      style={{ width: width || (isMobile ? "100vh" : "50vh"),
+        fontSize: 16
       }}
-      spinner={false}
+      
     />
   );
 }
@@ -88,9 +90,19 @@ export function SharedCommandPalette({ commands, isMobile }) {
 export function SharedHeader() {
   return (
     <div style={{ textAlign: "left", marginTop: "20px",marginBottom: "5px", fontSize: "1em", fontWeight: 300, marginBottom: "10px", width: "100" }}>
-      <Link to="/" style={{ color: "inherit" }}>
-        :::Trevor Van de Velde :::::::
+      <Link to="/" style={{ color: "#007bff" }}>
+        Trevor Van de Velde
       </Link>
+    </div>
+  );
+}
+
+export function SharedContact() {
+  return (
+    <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "20px", fontSize: "0.85em" }}>
+      <a style={{color: "#007bff"}}>contact me @</a>
+      <a href="mailto:trevorvandevelde@gmail.com" style={{ color: "#007bff" }}>email:trevorvandevelde(at)gmail.com</a>
+      <a href="https://instagram.com/vantrevor" target="_blank" rel="noopener noreferrer" style={{ color: "#007bff" }}>@vantrevor</a>
     </div>
   );
 }
