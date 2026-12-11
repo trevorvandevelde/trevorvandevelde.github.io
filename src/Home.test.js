@@ -28,7 +28,7 @@ jest.mock("./sharedLayout", () => ({
 jest.mock("./pictures/home/hackingGrains1.jpg", () => "hacking-grains.jpg");
 jest.mock("./pictures/home/hackingGrains_Mahjong.jpeg", () => "mahjong.jpeg");
 jest.mock("./pictures/home/LocusEnsemble2024.05.25-315.jpg", () => "superlubricity.jpg");
-jest.mock("./pictures/home/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02823.jpg", () => "cockpit.jpg");
+jest.mock("./pictures/home/cockpit-02823.jpg", () => "cockpit.jpg");
 jest.mock("./pictures/home/bodypic.jpg", () => "bodypic.jpg");
 jest.mock("./pictures/home/marionette.jpg", () => "marionette.jpg");
 

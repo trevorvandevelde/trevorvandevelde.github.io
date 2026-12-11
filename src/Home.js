@@ -12,7 +12,7 @@ import ProjectGallery from "./ProjectGallery";
 import hackingGrains1 from "./pictures/home/hackingGrains1.jpg";
 import hackingGrainsMahjong from "./pictures/home/hackingGrains_Mahjong.jpeg";
 import superlubricity1 from "./pictures/home/LocusEnsemble2024.05.25-315.jpg"
-import cockpit1 from "./pictures/home/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02823.jpg";
+import cockpit1 from "./pictures/home/cockpit-02823.jpg";
 import bodypic from "./pictures/home/bodypic.jpg";
 import marionette from "./pictures/home/marionette.jpg";
 import "./css/page-layout.css";

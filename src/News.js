@@ -1,5 +1,5 @@
 import React, { useCallback, useLayoutEffect, useRef, useState } from "react";
-import cockpitImage from "./pictures/cockpit/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02823.jpg";
+import cockpitImage from "./pictures/cockpit/cockpit-02823.jpg";
 import confluenceImage from "./pictures/news/confluences.jpg";
 import thinedgeImage from "./pictures/news/thinedge_2023.jpg";
 import tpiccImage from "./pictures/news/marionette.jpg"
