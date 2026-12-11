@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.4c01a25a.css",
-    "main.js": "/static/js/main.b9932238.js",
+    "main.js": "/static/js/main.ca10f3be.js",
     "static/js/696.e7bcb5a6.chunk.js": "/static/js/696.e7bcb5a6.chunk.js",
     "static/js/409.fa5b3f36.chunk.js": "/static/js/409.fa5b3f36.chunk.js",
     "static/js/68.16567db2.chunk.js": "/static/js/68.16567db2.chunk.js",
@@ -32,8 +32,7 @@
     "static/media/lineuponline.jpg": "/static/media/lineuponline.0d2d65b3d1fb2c649495.jpg",
     "static/media/marionette_2.png": "/static/media/marionette_2.0d2d65b3d1fb2c649495.png",
     "static/media/marionette_1.png": "/static/media/marionette_1.7ff014e3db5cab4212a2.png",
-    "static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02823.jpg": "/static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02823.17ed077d8311bb56ddba.jpg",
-    "static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02823.jpg": "/static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02823.17ed077d8311bb56ddba.jpg",
+    "static/media/cockpit-02823.jpg": "/static/media/cockpit-02823.17ed077d8311bb56ddba.jpg",
     "static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02855.jpg": "/static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02855.3cbbf7ff978dd8a6af96.jpg",
     "static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02826.jpg": "/static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02826.304be6707cbdc51b3ba6.jpg",
     "static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02835.jpg": "/static/media/MUTEK27_Jenn Mong-Trevor Van de Velde_Bruno Aïello-Destombes_DSC02835.13e2422dc932ae19e280.jpg",
@@ -60,7 +59,7 @@
     "static/media/mutek2026PLAY.jpeg": "/static/media/mutek2026PLAY.34df49aa9e36da9f203f.jpeg",
     "index.html": "/index.html",
     "main.4c01a25a.css.map": "/static/css/main.4c01a25a.css.map",
-    "main.b9932238.js.map": "/static/js/main.b9932238.js.map",
+    "main.ca10f3be.js.map": "/static/js/main.ca10f3be.js.map",
     "696.e7bcb5a6.chunk.js.map": "/static/js/696.e7bcb5a6.chunk.js.map",
     "409.fa5b3f36.chunk.js.map": "/static/js/409.fa5b3f36.chunk.js.map",
     "68.16567db2.chunk.js.map": "/static/js/68.16567db2.chunk.js.map",
@@ -80,6 +79,6 @@
   },
   "entrypoints": [
     "static/css/main.4c01a25a.css",
-    "static/js/main.b9932238.js"
+    "static/js/main.ca10f3be.js"
   ]
 }
